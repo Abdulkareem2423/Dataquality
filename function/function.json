@@ -1,0 +1,19 @@
+{
+    "scriptFile": "Main.py",
+    "bindings": [
+      {
+        "authLevel": "function",
+        "type": "httpTrigger",
+        "direction": "in",
+        "name": "req",
+        "methods": [ "get", "post" ],
+        "route": "data-quality/scan"
+      },
+      {
+        "type": "http",
+        "direction": "out",
+        "name": "$return"
+      }
+    ]
+  }
+  

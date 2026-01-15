@@ -1,0 +1,147 @@
+2026-01-14 22:27:58,573 - __main__ - INFO - Request b1161662: GET /api/data-quality/timeliness/scan-all from 127.0.0.1
+2026-01-14 22:27:58,603 - __main__ - WARNING - No API keys configured - running in development mode
+2026-01-14 22:33:09,011 - __main__ - INFO - ============================================================
+2026-01-14 22:33:09,053 - __main__ - INFO -    2 API key(s) configured
+2026-01-14 22:33:09,053 - __main__ - INFO - ============================================================
+2026-01-14 22:33:09,053 - __main__ - INFO - CORS allowed origins: ['*']
+2026-01-14 22:33:09,053 - __main__ - INFO - Rate limiting: Enabled
+2026-01-14 22:33:09,053 - __main__ - INFO - Request logging: Enabled
+2026-01-14 22:35:21,386 - __main__ - INFO - Request b1161662: GET /api/data-quality/timeliness/scan-all completed in 442.813s with status 200
+2026-01-14 22:35:21,397 - asyncio - ERROR - Exception in callback BaseProactorEventLoop._start_serving.<locals>.loop(<_OverlappedF...0.1', 50067))>) at C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py:817
+handle: <Handle BaseProactorEventLoop._start_serving.<locals>.loop(<_OverlappedF...0.1', 50067))>) at C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py:817>
+Traceback (most recent call last):
+  File "C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 831, in loop
+    self._make_socket_transport(
+  File "C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 638, in _make_socket_transport
+    return _ProactorSocketTransport(self, sock, protocol, waiter,
+  File "C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 604, in __init__
+    super().__init__(loop, sock, protocol, waiter, extra, server)
+  File "C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 185, in __init__
+    super().__init__(loop, sock, protocol, waiter, extra, server)
+  File "C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 330, in __init__
+    super().__init__(*args, **kw)
+  File "C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\proactor_events.py", line 65, in __init__
+    self._server._attach()
+  File "C:\Users\ShaikAbdulKareem(Qua\AppData\Local\Programs\Python\Python310\lib\asyncio\base_events.py", line 292, in _attach
+    assert self._sockets is not None
+AssertionError
+2026-01-14 22:35:34,361 - Main - INFO - ============================================================
+2026-01-14 22:35:34,381 - Main - INFO -    Authentication is disabled for all endpoints
+2026-01-14 22:35:34,385 - Main - INFO -    Set API_KEYS environment variable for production
+2026-01-14 22:35:34,385 - Main - INFO - ============================================================
+2026-01-14 22:35:34,386 - Main - INFO - CORS allowed origins: ['*']
+2026-01-14 22:35:34,386 - Main - INFO - Rate limiting: Enabled
+2026-01-14 22:35:34,386 - Main - INFO - Request logging: Enabled
+2026-01-14 22:41:10,243 - __main__ - INFO - ============================================================
+2026-01-14 22:41:10,257 - __main__ - INFO -    2 API key(s) configured
+2026-01-14 22:41:10,257 - __main__ - INFO - ============================================================
+2026-01-14 22:41:10,257 - __main__ - INFO - CORS allowed origins: ['*']
+2026-01-14 22:41:10,257 - __main__ - INFO - Rate limiting: Enabled
+2026-01-14 22:41:10,257 - __main__ - INFO - Request logging: Enabled
+2026-01-14 22:41:52,934 - __main__ - INFO - Request 0e5d035d: GET /docs from 127.0.0.1
+2026-01-14 22:41:52,934 - __main__ - INFO - Request 0e5d035d: GET /docs completed in 0.000s with status 200
+2026-01-14 22:41:53,013 - __main__ - INFO - Request c377c997: GET /openapi.json from 127.0.0.1
+2026-01-14 22:41:53,024 - __main__ - INFO - Request c377c997: GET /openapi.json completed in 0.011s with status 200
+2026-01-14 22:43:29,036 - __main__ - INFO - Request 4aaddf18: GET /api/data-quality/timeliness/scan-all from 127.0.0.1
+2026-01-14 22:48:10,919 - __main__ - INFO - Request 4aaddf18: GET /api/data-quality/timeliness/scan-all completed in 281.883s with status 200
+2026-01-14 23:00:11,484 - Main - INFO - ============================================================
+2026-01-14 23:00:11,491 - Main - INFO -    2 API key(s) configured
+2026-01-14 23:00:11,491 - Main - INFO - ============================================================
+2026-01-14 23:00:11,491 - Main - INFO - CORS allowed origins: ['*']
+2026-01-14 23:00:11,491 - Main - INFO - Rate limiting: Enabled
+2026-01-14 23:00:11,491 - Main - INFO - Request logging: Enabled
+2026-01-14 23:00:11,491 - Main - INFO - Database connection pool: 5 connections (max: 10)
+2026-01-14 23:00:11,491 - Main - INFO - Blob cache: 10 files, 500MB max
+2026-01-14 23:08:11,246 - Main - INFO - Shutting down - cleaning up connections...
+2026-01-14 23:08:11,246 - Main - INFO - Shutdown complete
+2026-01-14 23:08:12,505 - Main - INFO - ============================================================
+2026-01-14 23:08:13,127 - Main - INFO -    2 API key(s) configured
+2026-01-14 23:08:13,127 - Main - INFO - ============================================================
+2026-01-14 23:08:13,127 - Main - INFO - CORS allowed origins: ['*']
+2026-01-14 23:08:13,127 - Main - INFO - Rate limiting: Enabled
+2026-01-14 23:08:13,127 - Main - INFO - Request logging: Enabled
+2026-01-14 23:08:13,127 - Main - INFO - Database connection pool: 5 connections (max: 10)
+2026-01-14 23:08:13,127 - Main - INFO - Blob cache: 10 files, 500MB max
+2026-01-14 23:10:53,717 - __main__ - INFO - Request 4db0ed6c: GET /api/data-quality/timeliness/scan-all from 127.0.0.1
+2026-01-14 23:11:16,369 - __main__ - INFO - Request 4db0ed6c: GET /api/data-quality/timeliness/scan-all completed in 22.653s with status 500
+2026-01-14 23:13:13,776 - __main__ - INFO - Request 827ccd95: GET /api/data-quality/timeliness/scan-all from 127.0.0.1
+2026-01-14 23:16:08,034 - __main__ - INFO - Request 827ccd95: GET /api/data-quality/timeliness/scan-all completed in 174.257s with status 200
+2026-01-14 23:18:11,531 - Main - INFO - Shutting down - cleaning up connections...
+2026-01-14 23:18:11,531 - Main - INFO - Shutdown complete
+2026-01-14 23:18:13,003 - Main - INFO - ============================================================
+2026-01-14 23:18:13,462 - Main - INFO -    2 API key(s) configured
+2026-01-14 23:18:13,463 - Main - INFO - ============================================================
+2026-01-14 23:18:13,463 - Main - INFO - CORS allowed origins: ['*']
+2026-01-14 23:18:13,464 - Main - INFO - Rate limiting: Enabled
+2026-01-14 23:18:13,464 - Main - INFO - Request logging: Enabled
+2026-01-14 23:18:13,464 - Main - INFO - Database connection pool: 5 connections (max: 10)
+2026-01-14 23:18:13,464 - Main - INFO - Blob cache: 10 files, 500MB max
+2026-01-14 23:18:47,562 - Main - INFO - Shutting down - cleaning up connections...
+2026-01-14 23:18:47,562 - Main - INFO - Shutdown complete
+2026-01-14 23:18:48,388 - Main - INFO - ============================================================
+2026-01-14 23:18:48,393 - Main - INFO -    2 API key(s) configured
+2026-01-14 23:18:48,394 - Main - INFO - ============================================================
+2026-01-14 23:18:48,394 - Main - INFO - CORS allowed origins: ['*']
+2026-01-14 23:18:48,394 - Main - INFO - Rate limiting: Enabled
+2026-01-14 23:18:48,394 - Main - INFO - Request logging: Enabled
+2026-01-14 23:18:48,394 - Main - INFO - Database connection pool: 5 connections (max: 10)
+2026-01-14 23:18:48,394 - Main - INFO - Blob cache: 10 files, 500MB max
+2026-01-14 23:23:47,850 - Main - INFO - Shutting down - cleaning up connections...
+2026-01-14 23:23:47,850 - Main - INFO - Shutdown complete
+2026-01-14 23:23:48,703 - Main - INFO - ============================================================
+2026-01-14 23:23:48,709 - Main - INFO -    2 API key(s) configured
+2026-01-14 23:23:48,709 - Main - INFO - ============================================================
+2026-01-14 23:23:48,709 - Main - INFO - CORS allowed origins: ['*']
+2026-01-14 23:23:48,710 - Main - INFO - Rate limiting: Enabled
+2026-01-14 23:23:48,710 - Main - INFO - Request logging: Enabled
+2026-01-14 23:23:48,710 - Main - INFO - Database connection pool: 5 connections (max: 10)
+2026-01-14 23:23:48,710 - Main - INFO - Blob cache: 10 files, 500MB max
+2026-01-14 23:27:43,115 - __main__ - INFO - Request da43cc99: GET /docs from 127.0.0.1
+2026-01-14 23:27:43,118 - __main__ - INFO - Request da43cc99: GET /docs completed in 0.002s with status 200
+2026-01-14 23:27:43,245 - __main__ - INFO - Request 205f6973: GET /openapi.json from 127.0.0.1
+2026-01-14 23:27:43,247 - __main__ - INFO - Request 205f6973: GET /openapi.json completed in 0.002s with status 200
+2026-01-14 23:28:48,079 - Main - INFO - Shutting down - cleaning up connections...
+2026-01-14 23:28:48,080 - Main - INFO - Shutdown complete
+2026-01-14 23:28:48,697 - Main - INFO - ============================================================
+2026-01-14 23:28:48,708 - Main - INFO -    2 API key(s) configured
+2026-01-14 23:28:48,708 - Main - INFO - ============================================================
+2026-01-14 23:28:48,708 - Main - INFO - CORS allowed origins: ['*']
+2026-01-14 23:28:48,708 - Main - INFO - Rate limiting: Enabled
+2026-01-14 23:28:48,708 - Main - INFO - Request logging: Enabled
+2026-01-14 23:28:48,708 - Main - INFO - Database connection pool: 5 connections (max: 10)
+2026-01-14 23:28:48,709 - Main - INFO - Blob cache: 10 files, 500MB max
+2026-01-14 23:33:48,278 - Main - INFO - Shutting down - cleaning up connections...
+2026-01-14 23:33:48,279 - Main - INFO - Shutdown complete
+2026-01-14 23:33:49,113 - Main - INFO - ============================================================
+2026-01-14 23:33:49,129 - Main - INFO -    All endpoints are accessible without authentication
+2026-01-14 23:33:49,129 - Main - INFO -    Re-enable authentication in production (see commented code)
+2026-01-14 23:33:49,129 - Main - INFO - ============================================================
+2026-01-14 23:33:49,129 - Main - INFO - CORS allowed origins: ['*']
+2026-01-14 23:33:49,129 - Main - INFO - Rate limiting: Enabled
+2026-01-14 23:33:49,129 - Main - INFO - Request logging: Enabled
+2026-01-14 23:33:49,129 - Main - INFO - Database connection pool: 5 connections (max: 10)
+2026-01-14 23:33:49,129 - Main - INFO - Blob cache: 10 files, 500MB max
+2026-01-14 23:40:07,550 - Main - INFO - Shutting down - cleaning up connections...
+2026-01-14 23:40:07,550 - Main - INFO - Shutdown complete
+2026-01-14 23:40:08,564 - Main - INFO - ============================================================
+2026-01-14 23:40:08,564 - Main - INFO -    All endpoints are accessible without authentication
+2026-01-14 23:40:08,564 - Main - INFO -    Re-enable authentication in production (see commented code)
+2026-01-14 23:40:08,564 - Main - INFO - ============================================================
+2026-01-14 23:40:08,564 - Main - INFO - CORS allowed origins: ['*']
+2026-01-14 23:40:08,564 - Main - INFO - Rate limiting: Enabled
+2026-01-14 23:40:08,564 - Main - INFO - Request logging: Enabled
+2026-01-14 23:40:08,564 - Main - INFO - Database connection pool: 5 connections (max: 10)
+2026-01-14 23:40:08,564 - Main - INFO - Blob cache: 10 files, 500MB max
+2026-01-15 16:27:50,240 - __main__ - INFO - ============================================================
+2026-01-15 16:27:50,274 - __main__ - INFO -    All endpoints are accessible without authentication
+2026-01-15 16:27:50,274 - __main__ - INFO -    Re-enable authentication in production (see commented code)
+2026-01-15 16:27:50,274 - __main__ - INFO - ============================================================
+2026-01-15 16:27:50,274 - __main__ - INFO - CORS allowed origins: ['*']
+2026-01-15 16:27:50,274 - __main__ - INFO - Rate limiting: Enabled
+2026-01-15 16:27:50,274 - __main__ - INFO - Request logging: Enabled
+2026-01-15 16:27:50,274 - __main__ - INFO - Database connection pool: 5 connections (max: 10)
+2026-01-15 16:27:50,274 - __main__ - INFO - Blob cache: 10 files, 500MB max
+2026-01-15 19:04:02,329 - __main__ - INFO - Shutting down - cleaning up connections...
+2026-01-15 19:04:02,329 - __main__ - INFO - Shutdown complete

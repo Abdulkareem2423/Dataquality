@@ -1,0 +1,17 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "UseDevelopmentStorage=true",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+
+    "SQL_CONNECTION_STRING": "Driver={ODBC Driver 18 for SQL Server};Server=tcp:enterprise-iq-demo1-server.database.windows.net,1433;Database=free-sql-db-8919862;Uid=sqladmin;Pwd=enterpriseiqdemo1@2025;Encrypt=yes;TrustServerCertificate=no;Connection Timeout=30;",
+
+    "DQ_TABLE": "",
+    "DQ_SCHEMA": "dbo",
+    "DQ_PRIMARY_KEY": "ID",
+    "DQ_FRESHNESS_HOURS": "336",
+
+    "ALLOW_REQUEST_CONFIG": "false",
+    "DQ_CONFIG_JSON": ""
+  }
+}

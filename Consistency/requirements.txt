@@ -1,0 +1,21 @@
+# Enterprise IQ - Consistency API
+# Dependencies for the Consistency sub-dimension backend
+
+# Web Framework
+fastapi==0.104.1
+uvicorn[standard]==0.24.0
+
+# Database
+pyodbc==5.0.1
+
+# Data Validation
+pydantic==2.5.2
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# HTTP Client (for testing)
+httpx==0.25.2
+
+# Development/Testing
+pytest==7.4.3
